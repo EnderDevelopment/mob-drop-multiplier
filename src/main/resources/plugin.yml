@@ -1,0 +1,10 @@
+name: Plugin
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  breeze:
+    description: Control breeze mobs.
+    usage: /breeze <action> <target> <percentage>
+    permission: plugin.breeze
+    permission-message: You do not have permission to use this command.
